@@ -15,8 +15,4 @@ The guide is inside `ayg`. Start with its first page; everything else is found f
 
     ayg docs overview
 
-An AI agent that was given this repository to set up an Ayg for someone does the same: run
-the install line, then read that page and follow it. If the installer says GitHub's CLI is
-not logged in, that login is your user's step.
-
 This repository is the script's temporary home.

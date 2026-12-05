@@ -276,7 +276,7 @@ main() {
     if [ -n "$other" ] || [ -n "$loose" ] || [ -z "$ours" ]; then
         cmd="$dest/ayg"
     fi
-    echo "  Next: the guide is inside ayg. Start with its first page, you or your AI agent:"
+    echo "  Next: the guide is inside ayg. Start with its first page:"
     echo "    $cmd docs overview"
 }
 
