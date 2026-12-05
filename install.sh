@@ -270,7 +270,14 @@ main() {
         echo "  $dest is not on your PATH: add it (in ~/.profile or ~/.zshrc):"
         echo "    export PATH=\"$dest:\$PATH\""
     fi
-    echo "  Next: \`ayg docs\` is the guide: aiming ayg at your robot, updating it, going back."
+    # What comes next is said with the command as this terminal can run it: the whole path
+    # when a plain `ayg` would be another one, or none.
+    cmd=ayg
+    if [ -n "$other" ] || [ -n "$loose" ] || [ -z "$ours" ]; then
+        cmd="$dest/ayg"
+    fi
+    echo "  Next: the guide is inside ayg. Start with its first page, you or your AI agent:"
+    echo "    $cmd docs overview"
 }
 
 # In braces: a download cut anywhere in this line, too, runs nothing.
